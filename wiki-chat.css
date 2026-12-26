@@ -1,0 +1,19 @@
+.wiki-panel { padding-block: clamp(54px, 8vw, 100px); border-top: 1px solid var(--line); }
+.wiki-panel > * { max-width: 720px; }
+.wiki-panel h2 { margin: 0 0 12px; font-size: clamp(28px, 4vw, 44px); font-weight: 620; letter-spacing: -.06em; }
+.wiki-panel .wiki-note { color: var(--muted); font-size: 14px; line-height: 1.65; }
+.wiki-panel form { margin-top: 24px; }
+.wiki-panel label { display: block; margin-bottom: 8px; font-weight: 650; }
+.wiki-panel textarea { display: block; width: 100%; min-height: 86px; border: 1px solid #aeb5ba; padding: 12px; font: inherit; color: var(--ink); background: var(--white); resize: vertical; }
+.wiki-panel :is(textarea, button):focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.wiki-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }
+.wiki-panel button { font: inherit; cursor: pointer; min-height: 44px; padding: 8px 12px; }
+.wiki-panel button[type="submit"] { background: var(--blue); color: var(--white); border: 1px solid var(--blue); font-weight: 650; }
+.wiki-panel button[type="submit"]:disabled { opacity: .65; cursor: wait; }
+.wiki-panel button[type="button"] { border: 1px solid var(--line); background: transparent; color: var(--ink); text-align: left; }
+.wiki-status:empty { margin: 0; }
+.wiki-answer { border-left: 2px solid var(--blue); margin-top: 22px; padding: 16px 18px; background: var(--white); overflow-wrap: anywhere; }
+.wiki-text { white-space: pre-wrap; line-height: 1.7; margin: 8px 0 16px; }
+.wiki-meta { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; border-top: 1px solid var(--line); padding-top: 12px; margin: 0; font-size: 13px; line-height: 1.65; }
+.wiki-meta dt { font-weight: 650; }
+.wiki-meta dd { margin: 0; color: var(--muted); }
